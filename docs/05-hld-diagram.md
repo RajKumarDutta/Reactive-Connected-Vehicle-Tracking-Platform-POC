@@ -1,0 +1,1 @@
+![vehicle-flow-png](../assets/vehicle_telemetry_hld_light.png)
